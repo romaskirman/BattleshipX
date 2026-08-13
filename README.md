@@ -4,6 +4,9 @@
 Socket.IO + PostgreSQL (Drizzle ORM), frontend — React + Vite + Tailwind +
 shadcn/ui. Весь стек на TypeScript.
 
+Ссылка за задеплоенный проект: https://battleshipx.onrender.com
+(можно играть сходу по ссылке)
+
 ## Требования
 
 - Node.js 20.x ([nodejs.org](https://nodejs.org))
